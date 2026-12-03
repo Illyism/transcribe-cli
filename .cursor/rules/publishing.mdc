@@ -23,7 +23,7 @@ Examples of breaking changes:
 ## Publishing Commands
 
 ```bash
-cd /Users/illyism/Products/magicspace/magicspace-old/packages/transcribe
+cd transcribe-cli
 
 # 1. Version bump
 npm version major  # or minor, or patch

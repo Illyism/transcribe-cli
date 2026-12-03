@@ -24,7 +24,7 @@ Don't have an account? Sign up at [npmjs.com/signup](https://www.npmjs.com/signu
 ### 3. Test Locally (Optional but Recommended)
 
 ```bash
-cd /Users/illyism/Products/magicspace/magicspace-old/packages/transcribe
+cd transcribe-cli
 
 # Build
 bun run build

@@ -313,7 +313,7 @@ Audio is always transcribed at its original speed:
 
 **2-Pass Hybrid Pipeline (`--autofix`):**
 - **Pass 1**: Whisper-1 word timestamps, rebuilt into caption-length cues (~8 words / ~3.5s). Hostname + TLD stay in one cue (`picspot co` → autofix can write `PicSpot.co`).
-- **Pass 2**: Gemini Flash (or the model you pass) proofreads brands and punctuation in batches of 40 cues, up to 4 at a time. Each batch is sent only its own stretch of audio. If a batch returns the wrong cue count, that batch keeps the original text — timings are never replaced. Speaker labels are on by default; pass `--no-diarize` for on-screen captions.
+- **Pass 2**: Gemini Flash (or the model you pass) proofreads brands and punctuation in batches of 40 cues, up to 4 at a time. Each batch is sent only its own stretch of audio. If a batch returns the wrong cue count, that batch keeps the original text. Timings are never replaced. Speaker labels are on by default; pass `--no-diarize` for on-screen captions.
 
 **Result:** 
 - ⚡ 99.5% smaller uploads (2.7GB → ~20MB audio)
